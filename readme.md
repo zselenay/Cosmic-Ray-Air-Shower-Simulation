@@ -281,8 +281,3 @@ This project is released under the MIT License for educational and research purp
 
 ---
 
-**Author:** Computational Physics & Astroparticle Research  
-**Last Updated:** February 2026  
-**Contact:** [Your contact info]
-
-*"From a single proton, an avalanche of creation."*
